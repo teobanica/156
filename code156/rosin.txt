@@ -1,0 +1,7 @@
+m=45  Z_5 x Z_3^2  8 rows  all 28 pairs checked
+m=80  Z_5 x Z_2^4  11 rows  all 55 pairs checked
+m=96  Z_3 x Z_2^5  12 rows  all 66 pairs checked
+m=144  Z_3^2 x Z_2^4  15 rows  all 105 pairs checked
+m=192  Z_3 x Z_2^6  10 rows  all 45 pairs checked
+m=288  Z_3^2 x Z_2^5  18 rows  all 153 pairs checked
+m=324  Z_2^2 x Z_3^4  12 rows  all 66 pairs checked

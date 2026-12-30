@@ -1,0 +1,3 @@
+valid 4056 negative 2696 others 97344
+successive passes 4606936 525448 14880 3380 3240 2960
+maximum degree 3

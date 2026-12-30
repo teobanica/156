@@ -1,0 +1,5 @@
+backend=cuda fallback=false device=NVIDIA GeForce RTX 3050 6GB Laptop GPU runtime=12090 threads=128
+p=5 normalized=6 identity=1 other=0 first_singletons 5 0
+p=7 normalized=120 identity=1 other=0 first_singletons 98 14 7
+p=11 normalized=362880 identity=1 other=0 first_singletons 357808 4224 583 209 55
+p=13 normalized=39916800 identity=1 other=104 first_singletons 39716859 186836 8970 2665 1040 325

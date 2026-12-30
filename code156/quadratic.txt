@@ -1,0 +1,12 @@
+N=3: quadratic correlations, multiplicities and Gauss phases passed
+N=5: quadratic correlations, multiplicities and Gauss phases passed
+N=7: quadratic correlations, multiplicities and Gauss phases passed
+N=11: quadratic correlations, multiplicities and Gauss phases passed
+N=13: quadratic correlations, multiplicities and Gauss phases passed
+N=17: quadratic correlations, multiplicities and Gauss phases passed
+N=19: quadratic correlations, multiplicities and Gauss phases passed
+N=2: binary correlations, multiplicities and eighth roots passed
+N=4: binary correlations, multiplicities and eighth roots passed
+N=8: binary correlations, multiplicities and eighth roots passed
+N=16: binary correlations, multiplicities and eighth roots passed
+N=32: binary correlations, multiplicities and eighth roots passed

@@ -1,0 +1,9 @@
+order 21 group (21,) rows 6 pairs 15 OK
+order 24 group (2, 2, 6) rows 8 pairs 28 OK
+order 28 group (2, 2, 7) rows 6 pairs 15 OK
+order 33 group (33,) rows 6 pairs 15 OK
+order 36 group (2, 2, 3, 3) rows 9 pairs 36 OK
+order 48 group (3, 2, 2, 2, 2) rows 9 pairs 36 OK
+order 51 group (51,) rows 6 pairs 15 OK
+order 55 group (55,) rows 7 pairs 21 OK
+order 75 group (3, 5, 5) rows 8 pairs 28 OK

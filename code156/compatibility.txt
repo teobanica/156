@@ -1,0 +1,2 @@
+CPU and CUDA histograms agree. Normalized exceptions: 104
+degree, multiplicity: [(0, 39), (4, 65)]

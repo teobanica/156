@@ -1,0 +1,2 @@
+N=2: powers, projection weights and completed phase Gram passed
+N=4: tensor generator, fixed vector, traces and three orthogonal lines passed
